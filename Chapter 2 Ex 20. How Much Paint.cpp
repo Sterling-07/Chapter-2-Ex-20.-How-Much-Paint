@@ -10,13 +10,19 @@ using namespace std;
 
 int main()
 {
-    double onegallon = 340, fenceh = 6, fencel = 100;
-    double onecoat = (fenceh * fencel) / onegallon;
-    double twocoat = (((fenceh * fencel) / onegallon) * 2);
+    double onegallon = 340;
+    double fenceh, fencel;
 
-    cout << "The number of gallons it will take to paint two coats on a wooden fence 6 feet high and 100 feet long is equal to " << twocoat << " gallons" "\n";
+    cout << "The height of the fence in feet is ";
+    cin >> fenceh;
 
-    cout << "Based off this we can assume you would have to buy 4 gallons of paint in order to cover the entire fence";
+    cout << "The length of the fence in feet is ";
+    cin >> fencel;
+
+    double twocoat = ((fenceh * fencel) / onegallon) * 2;
+
+    cout << "The number of gallons it will take to paint two coats on this fence is equal to " << twocoat << " gallons" "\n";
+
 }
 
 
